@@ -1,0 +1,26 @@
+name: Validate public skills
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 scripts/check_skills.py
+      - run: python3 -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.20.0'
+      - name: Verify discovery through Vercel Skills CLI
+        run: |
+          npx --yes skills add . --list | tee /tmp/skill-catalog.txt
+          grep -qi periscope /tmp/skill-catalog.txt

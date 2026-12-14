@@ -1,0 +1,3 @@
+interface:
+  display_name: "Periscope"
+  short_description: "Reconnect the exploration to its original goal"
