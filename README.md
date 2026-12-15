@@ -4,6 +4,11 @@ A deliberately small, public collection of reusable agent skills. Each addition 
 
 **First skill: [Periscope](skills/periscope/SKILL.md)** - briefly return an exploratory conversation or project to its original purpose, preserving the useful detours rather than stopping them.
 
+| Skill | Use |
+| --- | --- |
+| [Storyboard](skills/storyboard/SKILL.md) | Compose an annotated PNG from existing frames. |
+| [Storyboard E2E](skills/storyboard-e2e/SKILL.md) | Capture, verify, and render test journeys for a PR. Install alongside Storyboard for the bundled renderer. |
+
 ## Install with Vercel's Skills CLI
 
 [Vercel Labs Skills](https://github.com/vercel-labs/skills) discovers `skills/<name>/SKILL.md` in GitHub repositories. The installer needs Node.js 22.20+; it does not need to be installed inside this repository.
@@ -11,6 +16,9 @@ A deliberately small, public collection of reusable agent skills. Each addition 
 ```sh
 # See what this repository offers
 npx skills add danalexilewis/skills --list
+
+# Install the storyboard skills together
+npx skills add danalexilewis/skills --skill storyboard storyboard-e2e --agent codex --global --yes
 
 # Install Periscope globally for Codex
 npx skills add danalexilewis/skills --skill periscope --agent codex --global --yes

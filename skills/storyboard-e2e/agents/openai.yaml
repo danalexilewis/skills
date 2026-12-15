@@ -1,0 +1,3 @@
+interface:
+  display_name: "Storyboard E2E"
+  short_description: "Capture verified test journeys for pull requests"
