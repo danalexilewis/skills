@@ -6,6 +6,8 @@ A deliberately small, public collection of reusable agent skills. Each addition 
 
 | Skill | Use |
 | --- | --- |
+| [Prospecting Setup](skills/prospecting-setup/SKILL.md) | Turn real choices and disagreements into a versioned assessment framework. |
+| [Prospecting](skills/prospecting/SKILL.md) | Apply that framework to a lead or cohort, check the evidence and keep separate human judgements. |
 | [Storyboard](skills/storyboard/SKILL.md) | Compose an annotated PNG from existing frames. |
 | [Storyboard E2E](skills/storyboard-e2e/SKILL.md) | Capture, verify, and render test journeys for a PR. Install alongside Storyboard for the bundled renderer. |
 
@@ -16,6 +18,9 @@ A deliberately small, public collection of reusable agent skills. Each addition 
 ```sh
 # See what this repository offers
 npx skills add danalexilewis/skills --list
+
+# Design a framework, then run it with the local evaluator
+npx skills add danalexilewis/skills --skill prospecting-setup prospecting --agent codex --global --yes
 
 # Install the storyboard skills together
 npx skills add danalexilewis/skills --skill storyboard storyboard-e2e --agent codex --global --yes

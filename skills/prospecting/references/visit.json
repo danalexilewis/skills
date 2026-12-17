@@ -1,0 +1,27 @@
+{
+  "id": "fictional-repair-visits",
+  "version": "0.1",
+  "status": "trial",
+  "decision": "Which workshops should get the two remaining visit slots?",
+  "outcome": "Contribution per visit after time and travel costs",
+  "horizon": "Next 30 days",
+  "review": "Compare predicted priority with the first six completed visits, including one distant site.",
+  "minimum_coverage": 100,
+  "groups": {
+    "visit_value": {
+      "weight": 1,
+      "criteria": {
+        "compatible_units": {
+          "weight": 1,
+          "levels": {
+            "none": {"points": 0, "anchor": "No compatible unit available", "proof": ["inventory"]},
+            "one": {"points": 1, "anchor": "One compatible unit", "proof": ["inventory"]},
+            "several": {"points": 3, "anchor": "Two to five compatible units together", "proof": ["inventory"]},
+            "six_plus": {"points": 5, "anchor": "Six or more compatible units together", "proof": ["inventory", "availability"]}
+          }
+        }
+      }
+    }
+  },
+  "gates": {"slot": "Wait for supervisor confirmation before dispatch."}
+}

@@ -1,0 +1,21 @@
+{
+  "framework": "fictional-repair-visits",
+  "version": "0.1",
+  "sha256": "9dd28af1cd2b114b52409147c0e90b5abff78a7b2af6c5e5d486473478d40de4",
+  "review_id": "example-01",
+  "prospect_id": "fictional-workshop",
+  "as_of": "2026-01-19",
+  "ratings": {
+    "compatible_units": {
+      "level": "six_plus",
+      "why": "Six bench machines accept the same kit and can be serviced in one stop.",
+      "evidence": {
+        "inventory": "Fictional equipment sheet, lines 3\u20138",
+        "availability": "Fictional production calendar, 20 January shutdown"
+      }
+    }
+  },
+  "gates": {
+    "slot": null
+  }
+}
