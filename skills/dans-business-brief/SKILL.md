@@ -13,7 +13,7 @@ State the problem, what you'll do about it and what success looks like. No fluff
 
 1. **Understand the scope.** Read what they gave you. If it's vague, ask about the problem, who decides and what they'd be saying yes to. Don't ask for what you can look up.
 2. **Gather context.** Check their existing notes, plans and earlier briefs for facts and wording. Search the web only if they ask.
-3. **Fill in the template.** Drop any section that adds nothing. Five strong sections beat nine padded ones. The overview always stays, and the more you drop, the more it has to carry.
+3. **Fill in the template.** See [a worked example](references/example.md) for the tone and level of detail. Drop any section that adds nothing. Five strong sections beat nine padded ones. The overview always stays, and the more you drop, the more it has to carry.
 4. **Mark what you don't know.** Never invent a number, name, date or cost. Write "Not known yet" and say who could answer it.
 5. **Cut it to 800 words or fewer,** about two pages. Save it as Markdown where they keep documents, and leave it as a draft until they approve it.
 
@@ -84,6 +84,10 @@ The total, who pays, and what you expect to get back.
 | Phase | What happens | Estimate |
 | --- | --- | --- |
 | 1 | [what] | [how long] |
+
+## Related
+
+- [title and link]: [how it connects]
 ```
 
 ## Get each part right
@@ -95,6 +99,7 @@ The total, who pays, and what you expect to get back.
 - **Risks and opportunities sit together,** so the reader can weigh what could go wrong against what it could open up.
 - **The whole cost.** Include people's time, ongoing costs and tax where it applies. Say which figures are quotes and which are estimates, and use a range when you're unsure.
 - **Stakeholders** are the people who approve it, do it or need to know. It isn't an organisation chart.
+- **Related** links to plans, briefs and sources this depends on or affects. Only list ones that exist.
 - **Tone.** Direct and specific, as if to a smart colleague who doesn't know the background. "We will", not "it is proposed that we might consider".
 
 ## Before you hand it over
