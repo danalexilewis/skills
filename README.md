@@ -6,6 +6,7 @@ A deliberately small, public collection of reusable agent skills. Each addition 
 
 | Skill | Use |
 | --- | --- |
+| [Dan's Business Brief](skills/dans-business-brief/SKILL.md) | Write a brief or business case of two pages or less, using Dan Lewis's structure. |
 | [Prospecting Setup](skills/prospecting-setup/SKILL.md) | Turn real choices and disagreements into a versioned assessment framework. |
 | [Prospecting](skills/prospecting/SKILL.md) | Apply that framework to a lead or cohort, check the evidence and keep separate human judgements. |
 | [Storyboard](skills/storyboard/SKILL.md) | Compose an annotated PNG from existing frames. |
