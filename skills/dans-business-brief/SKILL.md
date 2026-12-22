@@ -1,6 +1,6 @@
 ---
 name: dans-business-brief
-description: Write a sharp business brief of two pages or less, using Dan Lewis's structure of overview, problem, objectives, solution, outcomes and outputs, risks, opportunities, timeline, budget and stakeholders. Use when someone needs a business brief, business case, proposal summary or project one-pager, or wants a decision on an idea.
+description: Write a sharp business brief of two pages or less, using Dan Lewis's structure of overview, problem, objectives, solution, outcomes, outputs, stakeholders, risks, opportunities, budget and timeline. Use when someone needs a business brief, business case, proposal summary or project one-pager, or wants a decision on an idea.
 ---
 
 # Dan's business brief
@@ -42,11 +42,24 @@ What's broken, missing or painful. Name the symptoms, who feels them and what it
 
 What you'll actually do. Enough detail for someone to say "yes, go" or "no, wrong direction". Give each serious alternative you rejected one line, with the reason.
 
-## Outcomes and outputs
+## Outcomes
 
-| Outcome (what changes) | Output (what we deliver) |
-| --- | --- |
-| Customers get a quote the same day | A price list and a quote template |
+What changes for people once this is done.
+
+- Customers get a quote the same day
+
+## Outputs
+
+What we'll deliver to make that happen.
+
+- A price list and a quote template
+
+## Stakeholders
+
+| Role | Who | What they care about |
+| --- | --- | --- |
+| Decides | [name] | [interest] |
+| Does the work | [name] | [interest] |
 
 ## Risks
 
@@ -58,12 +71,6 @@ What you'll actually do. Enough detail for someone to say "yes, go" or "no, wron
 
 2 or 3 bullets. What else does this make possible?
 
-## Timeline
-
-| Phase | What happens | Estimate |
-| --- | --- | --- |
-| 1 | [what] | [how long] |
-
 ## Budget
 
 | Item | Cost | One-off or ongoing | Based on |
@@ -72,19 +79,18 @@ What you'll actually do. Enough detail for someone to say "yes, go" or "no, wron
 
 The total, who pays, and what you expect to get back.
 
-## Stakeholders
+## Timeline
 
-| Role | Who | What they care about |
+| Phase | What happens | Estimate |
 | --- | --- | --- |
-| Decides | [name] | [interest] |
-| Does the work | [name] | [interest] |
+| 1 | [what] | [how long] |
 ```
 
 ## Get each part right
 
 - **Problem before solution, always.** If the problem isn't clear, the solution isn't ready for a brief. "We don't have a booking system" is a solution in disguise. "We lose about two bookings a week because nobody answers the phone" is a problem.
 - **Objectives you could check.** Not "improve the customer experience", but "reply to every enquiry within a day".
-- **Outcomes and outputs are different.** An outcome is what changes for people. An output is the thing you deliver.
+- **Outcomes and outputs are different.** An outcome is what changes for people. An output is the thing you deliver. Every output should lead to an outcome.
 - **Real risks only.** List 3 to 5 that are likely and specific to this work. If you can't say what you'd do about one, look at the solution again.
 - **Risks and opportunities sit together,** so the reader can weigh what could go wrong against what it could open up.
 - **The whole cost.** Include people's time, ongoing costs and tax where it applies. Say which figures are quotes and which are estimates, and use a range when you're unsure.
