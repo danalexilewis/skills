@@ -1,6 +1,6 @@
 ---
 name: dans-business-brief
-description: Write a sharp business brief of two pages or less, using Dan Lewis's structure of overview, problem, objectives, solution, outcomes and outputs, risks, timeline, budget, opportunities and stakeholders. Use when someone needs a business brief, business case, proposal summary or project one-pager, or wants a decision on an idea.
+description: Write a sharp business brief of two pages or less, using Dan Lewis's structure of overview, problem, objectives, solution, outcomes and outputs, risks, opportunities, timeline, budget and stakeholders. Use when someone needs a business brief, business case, proposal summary or project one-pager, or wants a decision on an idea.
 ---
 
 # Dan's business brief
@@ -54,6 +54,10 @@ What you'll actually do. Enough detail for someone to say "yes, go" or "no, wron
 | --- | --- | --- | --- |
 | [what could go wrong] | Low, medium or high | Low, medium or high | [action] |
 
+## Opportunities
+
+2 or 3 bullets. What else does this make possible?
+
 ## Timeline
 
 | Phase | What happens | Estimate |
@@ -67,10 +71,6 @@ What you'll actually do. Enough detail for someone to say "yes, go" or "no, wron
 | [what] | [amount or range] | One-off, monthly or yearly | [quote, past cost or estimate] |
 
 The total, who pays, and what you expect to get back.
-
-## Opportunities
-
-2 or 3 bullets. What else does this make possible?
 
 ## Stakeholders
 
@@ -86,6 +86,7 @@ The total, who pays, and what you expect to get back.
 - **Objectives you could check.** Not "improve the customer experience", but "reply to every enquiry within a day".
 - **Outcomes and outputs are different.** An outcome is what changes for people. An output is the thing you deliver.
 - **Real risks only.** List 3 to 5 that are likely and specific to this work. If you can't say what you'd do about one, look at the solution again.
+- **Risks and opportunities sit together,** so the reader can weigh what could go wrong against what it could open up.
 - **The whole cost.** Include people's time, ongoing costs and tax where it applies. Say which figures are quotes and which are estimates, and use a range when you're unsure.
 - **Stakeholders** are the people who approve it, do it or need to know. It isn't an organisation chart.
 - **Tone.** Direct and specific, as if to a smart colleague who doesn't know the background. "We will", not "it is proposed that we might consider".
