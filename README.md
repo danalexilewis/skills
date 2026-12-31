@@ -7,6 +7,7 @@ A deliberately small, public collection of reusable agent skills. Each addition 
 | Skill | Use |
 | --- | --- |
 | [Dan's Business Brief](skills/dans-business-brief/SKILL.md) | Write a brief or business case of two pages or less, using Dan Lewis's structure. |
+| [R3](skills/r3/SKILL.md) | Review what is there, research what is possible, and recommend a reasonable middle against two extreme options. |
 | [Prospecting Setup](skills/prospecting-setup/SKILL.md) | Turn real choices and disagreements into a versioned assessment framework. |
 | [Prospecting](skills/prospecting/SKILL.md) | Apply that framework to a lead or cohort, check the evidence and keep separate human judgements. |
 | [Storyboard](skills/storyboard/SKILL.md) | Compose an annotated PNG from existing frames. |
@@ -28,6 +29,9 @@ npx skills add danalexilewis/skills --skill storyboard storyboard-e2e --agent co
 
 # Install Periscope globally for Codex
 npx skills add danalexilewis/skills --skill periscope --agent codex --global --yes
+
+# Install R3 globally for Codex
+npx skills add danalexilewis/skills --skill r3 --agent codex --global --yes
 
 # Or for Claude Code (choose any supported agent)
 npx skills add danalexilewis/skills --skill periscope --agent claude-code --global --yes
